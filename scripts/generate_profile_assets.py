@@ -295,7 +295,7 @@ def credentials_svg(mode: str) -> str:
     for label, w in zip(items, widths):
         chips.append(
             f"""
-      <g transform="translate({x},18)">
+      <g transform="translate({x},8)">
         <rect width="{w}" height="36" rx="18" fill="{t["chip_bg"]}" stroke="{t["chip_stroke"]}"/>
         <circle cx="18" cy="18" r="4" fill="{t["amber"]}"/>
         <text x="32" y="23" fill="{t["ink"]}" font-size="12.5" font-weight="600">{label}</text>
@@ -304,7 +304,7 @@ def credentials_svg(mode: str) -> str:
         )
         x += w + 12
     return f"""<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="72" viewBox="0 0 1280 72" role="img" aria-label="AWS certifications and community">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="52" viewBox="0 0 1280 52" role="img" aria-label="AWS certifications and community">
   <defs>
     <style><![CDATA[{css(t)}]]></style>
   </defs>
@@ -316,7 +316,7 @@ def credentials_svg(mode: str) -> str:
 def footer_svg(mode: str) -> str:
     t = THEMES[mode]
     return f"""<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="132" viewBox="0 0 1280 132" role="img" aria-label="Footer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="148" viewBox="0 0 1280 148" role="img" aria-label="Footer">
   <defs>
     <style><![CDATA[{css(t)}]]></style>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
@@ -328,16 +328,16 @@ def footer_svg(mode: str) -> str:
       <stop offset="100%" stop-color="{t["cyan"]}"/>
     </linearGradient>
     <clipPath id="frame">
-      <rect width="1280" height="132" rx="16"/>
+      <rect width="1280" height="148" rx="16"/>
     </clipPath>
   </defs>
   <g clip-path="url(#frame)">
-    <rect width="1280" height="132" fill="url(#bg)"/>
-    <path d="M0 92 C 180 68, 340 112, 540 88 C 760 62, 940 108, 1280 80 L 1280 132 L 0 132 Z" fill="{t["wave"]}" opacity="0.95"/>
-    <path class="flow" d="M0 86 C 180 62, 340 106, 540 82 C 760 56, 940 102, 1280 74" fill="none" stroke="url(#accent)" stroke-width="2"/>
-    <text x="640" y="46" text-anchor="middle" fill="{t["footer_ink"]}" font-size="16" font-weight="600">Building production AI on AWS</text>
-    <text x="640" y="70" text-anchor="middle" fill="{t["muted"]}" font-size="13" font-weight="500">Atlanta  ·  CloudAndhra  ·  github.com/Ajayuppu</text>
-    <rect x="0.75" y="0.75" width="1278.5" height="130.5" rx="15.5" fill="none" stroke="{t["line"]}" stroke-width="1.5"/>
+    <rect width="1280" height="148" fill="url(#bg)"/>
+    <path d="M0 112 C 180 90, 340 132, 540 108 C 760 84, 940 128, 1280 100 L 1280 148 L 0 148 Z" fill="{t["wave"]}" opacity="0.95"/>
+    <path class="flow" d="M0 106 C 180 84, 340 126, 540 102 C 760 78, 940 122, 1280 94" fill="none" stroke="url(#accent)" stroke-width="2"/>
+    <text x="640" y="50" text-anchor="middle" fill="{t["footer_ink"]}" font-size="18" font-weight="600">Building production AI on AWS</text>
+    <text x="640" y="76" text-anchor="middle" fill="{t["ink"]}" font-size="14" font-weight="500">Atlanta  ·  CloudAndhra  ·  github.com/Ajayuppu</text>
+    <rect x="0.75" y="0.75" width="1278.5" height="146.5" rx="15.5" fill="none" stroke="{t["line"]}" stroke-width="1.5"/>
   </g>
 </svg>
 """

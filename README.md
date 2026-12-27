@@ -9,12 +9,10 @@
 <br>
 
 <a href="https://www.linkedin.com/in/ajayuppu"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://x.com/AjayUppu1"><img src="https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+<a href="https://x.com/AjayUppu1"><img src="https://img.shields.io/badge/X-334155?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
 <a href="https://medium.com/@ajay.uppu6"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
 <a href="https://cloudandhra.com"><img src="https://img.shields.io/badge/CloudAndhra-0F766E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="CloudAndhra"></a>
 <a href="mailto:ajay.uppu6@gmail.com"><img src="https://img.shields.io/badge/Email-B45309?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Ajay Uppu"></a>
-
-<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/credentials-dark.svg">

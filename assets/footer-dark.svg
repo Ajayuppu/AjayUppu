@@ -34,10 +34,10 @@
   </defs>
   <g clip-path="url(#frame)">
     <rect width="1280" height="148" fill="url(#bg)"/>
-    <path d="M0 112 C 180 90, 340 132, 540 108 C 760 84, 940 128, 1280 100 L 1280 148 L 0 148 Z" fill="#0b1424" opacity="0.95"/>
-    <path class="flow" d="M0 106 C 180 84, 340 126, 540 102 C 760 78, 940 122, 1280 94" fill="none" stroke="url(#accent)" stroke-width="2"/>
-    <text x="640" y="50" text-anchor="middle" fill="#e8eef8" font-size="18" font-weight="600">Building production AI on AWS</text>
-    <text x="640" y="76" text-anchor="middle" fill="#f4f7fb" font-size="14" font-weight="500">Atlanta  ·  CloudAndhra  ·  github.com/Ajayuppu</text>
+    <path d="M0 118 C 180 98, 340 136, 540 114 C 760 92, 940 132, 1280 106 L 1280 148 L 0 148 Z" fill="#0b1424" opacity="0.95"/>
+    <path class="flow" d="M0 112 C 180 92, 340 130, 540 108 C 760 86, 940 126, 1280 100" fill="none" stroke="url(#accent)" stroke-width="2"/>
+    <text x="640" y="48" text-anchor="middle" fill="#e8eef8" font-size="18" font-weight="600">Building production AI on AWS</text>
+    <text x="640" y="74" text-anchor="middle" fill="#f4f7fb" font-size="14" font-weight="500">Atlanta  ·  CloudAndhra  ·  github.com/Ajayuppu</text>
     <rect x="0.75" y="0.75" width="1278.5" height="146.5" rx="15.5" fill="none" stroke="#24344f" stroke-width="1.5"/>
   </g>
 </svg>

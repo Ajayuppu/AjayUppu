@@ -249,9 +249,9 @@ def hero_svg(mode: str) -> str:
 def focus_svg(mode: str) -> str:
     t = THEMES[mode]
     cards = [
-        ("01", "Generative AI", "RAG, Bedrock, SageMaker, and production LLM systems."),
-        ("02", "Voice &amp; agents", "Conversational AI, latency, and multilingual voice on AWS."),
-        ("03", "Cloud architecture", "Serverless pipelines, release gates, and observable platforms."),
+        ("01", "Generative AI", "RAG, Bedrock, SageMaker, and production LLMs."),
+        ("02", "Voice &amp; agents", "Conversational AI, latency, and multilingual voice."),
+        ("03", "Cloud architecture", "Serverless pipelines, release gates, observability."),
     ]
     card_markup = []
     for i, (num, title, body) in enumerate(cards):
@@ -264,7 +264,7 @@ def focus_svg(mode: str) -> str:
         <rect x="18" y="16" width="36" height="3" rx="1.5" fill="{accent}"/>
         <text x="24" y="42" fill="{t["cyan"]}" font-size="12" font-weight="600" letter-spacing="1.6">{num}</text>
         <text x="24" y="70" fill="{t["ink"]}" font-size="20" font-weight="600">{title}</text>
-        <text x="24" y="96" fill="{t["muted"]}" font-size="13.5" font-weight="500">{body}</text>
+        <text x="24" y="96" fill="{t["muted"]}" font-size="13" font-weight="500">{body}</text>
       </g>
             """
         )
@@ -333,10 +333,10 @@ def footer_svg(mode: str) -> str:
   </defs>
   <g clip-path="url(#frame)">
     <rect width="1280" height="148" fill="url(#bg)"/>
-    <path d="M0 112 C 180 90, 340 132, 540 108 C 760 84, 940 128, 1280 100 L 1280 148 L 0 148 Z" fill="{t["wave"]}" opacity="0.95"/>
-    <path class="flow" d="M0 106 C 180 84, 340 126, 540 102 C 760 78, 940 122, 1280 94" fill="none" stroke="url(#accent)" stroke-width="2"/>
-    <text x="640" y="50" text-anchor="middle" fill="{t["footer_ink"]}" font-size="18" font-weight="600">Building production AI on AWS</text>
-    <text x="640" y="76" text-anchor="middle" fill="{t["ink"]}" font-size="14" font-weight="500">Atlanta  ·  CloudAndhra  ·  github.com/Ajayuppu</text>
+    <path d="M0 118 C 180 98, 340 136, 540 114 C 760 92, 940 132, 1280 106 L 1280 148 L 0 148 Z" fill="{t["wave"]}" opacity="0.95"/>
+    <path class="flow" d="M0 112 C 180 92, 340 130, 540 108 C 760 86, 940 126, 1280 100" fill="none" stroke="url(#accent)" stroke-width="2"/>
+    <text x="640" y="48" text-anchor="middle" fill="{t["footer_ink"]}" font-size="18" font-weight="600">Building production AI on AWS</text>
+    <text x="640" y="74" text-anchor="middle" fill="{t["ink"]}" font-size="14" font-weight="500">Atlanta  ·  CloudAndhra  ·  github.com/Ajayuppu</text>
     <rect x="0.75" y="0.75" width="1278.5" height="146.5" rx="15.5" fill="none" stroke="{t["line"]}" stroke-width="1.5"/>
   </g>
 </svg>

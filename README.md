@@ -27,7 +27,6 @@
 Cloud & AI/ML Engineer and AWS Solutions Architect based in Atlanta. I design and ship production Generative AI systems on AWS — retrieval-augmented generation, voice and conversational agents, SageMaker and Bedrock inference, and serverless pipelines.
 
 - **Now:** MS in Data Science & Analytics at Georgia State University (4.0 GPA, Fall 2026 – Dec 2027)
-- **Company:** Founder & CEO of [CloudAndhra](https://cloudandhra.com)
 - **Previously:** Cloud and AI Engineer at Futuralis in Hyderabad (Oct 2022 – Jul 2025), building Generative AI, RAG, voice assistants, and AWS infrastructure
 - **Community:** AWS Community Builder for AI Engineering; attended AWS re:Invent 2025 and AWS re:Invent 2026 in Las Vegas
 
